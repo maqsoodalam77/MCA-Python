@@ -1,0 +1,10 @@
+import random
+
+number = random.randint(1, 10)
+
+guess = int(input("Guess a number between 1 and 10: "))
+
+if guess == number:
+    print("You guessed it right!")
+else:
+    print("Sorry, wrong guess. The number was", number)
